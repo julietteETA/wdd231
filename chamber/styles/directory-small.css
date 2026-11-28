@@ -675,15 +675,24 @@ button:hover {
 
 /*card styling*/
 
-.discovery-card{
+.discovery-card {
+
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "card1"
+        "card2"
+        "card3"
+        "card4"
+        "card5"
+        "card6"
+        "card7"
+        "card8";
     background-color: var(--color1);
     border: 10px;
     padding: 1rem;
     box-shadow: 0 2px 6px var(--color-var);
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-
 }
 
 .discovery-card img {
@@ -701,20 +710,7 @@ button:hover {
     text-transform:capitalize;
 }
 
-.discovery-card {
-    display: grid;
-    gap: 2rem;
-    grid-template-columns: 1fr;
-    grid-template-areas:
-        "card1"
-        "card2"
-        "card3"
-        "card4"
-        "card5"
-        "card6"
-        "card7"
-        "card8";
-}
+
 
 /*Local storage info*/
 
