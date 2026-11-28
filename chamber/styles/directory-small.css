@@ -636,3 +636,116 @@ button:hover {
         padding: 1rem;
         font-style: italic;
     }
+
+    /*DISCOVERY*/
+
+/*1. For each card */
+
+.itemCard-1 {
+    grid-area: card1;
+}
+
+.itemCard-2 {
+    grid-area: card2;
+}
+
+.itemCard-3 {
+    grid-area: card3;
+}
+
+.itemCard-4 {
+    grid-area: card4;
+}
+
+.itemCard-5 {
+    grid-area: card5;
+}
+
+.itemCard-6 {
+    grid-area: card6;
+}
+
+.itemCard-7 {
+    grid-area: card7;
+}
+
+.itemCard-8 {
+    grid-area: card8;
+}
+
+/*card styling*/
+
+.discovery-card{
+    background-color: var(--color1);
+    border: 10px;
+    padding: 1rem;
+    box-shadow: 0 2px 6px var(--color-var);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+}
+
+.discovery-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.discovery-card button {
+    padding: 0.5rem 1rem;
+    background-color: var(--color-var);
+    color: var(--color1);
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform:capitalize;
+}
+
+.discovery-card {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "card1"
+        "card2"
+        "card3"
+        "card4"
+        "card5"
+        "card6"
+        "card7"
+        "card8";
+}
+
+/*Local storage info*/
+
+.visit-banner {
+    max-width: 1600px;
+    margin: 0 auto 1.25rem auto;
+    padding: 0.75rem 1rem;
+    background-color: #e0e7ff;
+    color: var(--color);
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.visit-banner button {
+    background: transparent;
+    border: none;
+    font-size: 1.4rem;
+    color:var(--color-var);
+    
+}
+
+.visit-banner button:hover {
+    color: var(--color3);
+}
+
+
+
+
+
+
+

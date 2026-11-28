@@ -1,0 +1,52 @@
+@media (min-width: 1025px) {
+    .discovery-card {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas:
+            
+            "card1 card2 card3 card4"
+            "card5 card6 card7 card8"
+            ;
+        padding: 2rem;
+    }
+        
+
+        .discovery-card figure {
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            border-radius: 6px;
+        }
+    
+        .discovery-card address {
+            font-style: normal;
+            font-size: 0.9rem;
+        }
+    
+        .discovery-card p {
+            flex-grow: 1;
+            line-height: 1.4;
+        }
+    .discover{
+        max-width: 1800px;
+    }
+
+        .discovery-card button {
+            font-size: x-small;
+        }
+/* CSS hover on images*/
+
+.discovery-card img {
+    filter: grayscale(45%) brightness(0.95);
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.discovery-card figure:hover img {
+    filter: grayscale(0%) brightness(1.05);
+    transform: scale(1.05) rotate(1.5deg);
+}
+
+
+
+       
+}
