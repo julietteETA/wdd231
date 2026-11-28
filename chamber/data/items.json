@@ -1,85 +1,76 @@
 {
     "items": [
         {
-            "itemName": "English Test Assistance",
-            "itemTagLine": "Business Tag Line",
-            "description ": "info@gmail.com",
-            "phone": "800-555-1234",
-            "url":"myBusiness.com",
-            "imageUrl": "https://julietteETA.github.io/wdd231/chamber/images/business1.svg",
-            "membershipLevel": "3"
+            "itemName": "The dresser",
+            "itemTagLine": "Dress like a king",
+            "itemDescription": "sell all types of clothes, from classy to casual clothes",
+            "itemContact": "800-555-1234",
+            "itemUrl": "theDresser.com",
+            "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/clothes-item.jpg",
+            "itemLocation": "Kananga D.R. Congo"
         },
         {
-            "businessName": "Fishy",
-            "businessTagLine": "Business Tag Line",
-            "email": "info@gmail.com",
-            "phone": "800-555-1234",
-            "url":"myBusiness.com",
-            "imageUrl": "https://julietteETA.github.io/wdd231/chamber/images/business7.svg",
-            "membershipLevel": "2"
+            "itemName": "Kin Coffee",
+            "itemTagLine": "Drink at home",
+            "itemDescription": "Kin coffee offers breakfast like home",
+            "itemContact": "800-555-1234",
+            "itemUrl": "kinCoffee.com",
+            "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/coffee-item.webp",
+            "itemLocation": "Kinshasa D.R. Congo"
         },
         {
-            "businessName": "Kin Transport",
-            "businessTagLine": "Business Tag Line",
-            "email": "info@gmail.com",
-            "phone": "800-555-1234",
-            "url":"myBusiness.com",
-            "imageUrl": "https://julietteETA.github.io/wdd231/chamber/images/business3.svg",
-            "membershipLevel": "1"
+            "itemName": "Flowers Perfume",
+            "itemTagLine": "Find Your Type",
+            "itemDescription": "Tulip flowers are our favorite",
+            "itemContact": "800-555-1234",
+            "itemUrl": "flowersPerfume.com",
+            "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/flowers-item.webp",
+            "itemLocation": "Matadi D.R. Congo"
         },
         {
-            "businessName": "Coco Juice",
-            "businessTagLine": "Business Tag Line",
-            "email": "info@gmail.com",
-            "phone": "800-555-1234",
-            "url":"myBusiness.com",
-            "imageUrl": "https://julietteETA.github.io/wdd231/chamber/images/business6.svg",
-            "membershipLevel": "3"
+            "itemName": "Event Planner",
+            "itemTagLine": "Your Event becomes OURS",
+            "itemDescription": "from guests, foods serving to each step of the event",
+            "itemContact": "800-555-1234",
+            "itemUrl": "eventPlanner.com",
+            "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/event-item.webp",
+            "itemLocation": "Bukavu D.R. Congo"
         },
         {
-            "businessName": "Express Clean",
-            "businessTagLine": "Business Tag Line",
-            "email": "info@gmail.com",
-            "phone": "800-555-1234",
-            "url":"myBusiness.com",
-            "imageUrl": "https://julietteETA.github.io/wdd231/chamber/images/business8.svg",
-            "membershipLevel": "2"
+            "itemName": "Bio Fruits",
+            "itemTagLine": "Fruits from trees",
+            "itemDescription": "We make sure that our trees naturally grows and give you the best",
+            "itemContact": "800-555-1234",
+            "itemUrl": "bioFruits.com",
+            "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/fruits-item.webp",
+            "itemLocation": "Mbandaka D.R. Congo"
         },
         {
-            "businessName": "Call center service",
-            "businessTagLine": "Business Tag Line",
-            "email": "info@gmail.com",
-            "phone": "800-555-1234",
-            "url":"myBusiness.com",
-            "imageUrl": "https://julietteETA.github.io/wdd231/chamber/images/business9.svg",
-            "membershipLevel": "1"
+            "itemName": "Street Grocery",
+            "itemTagLine": "Your Kitchen is here",
+            "itemDescription": "You can find anything you need for cooking",
+            "itemContact": "800-555-1234",
+            "itemUrl": "streetGrocery.com",
+            "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/grocery-item.webp",
+            "itemLocation": "Kwilu D.R. Congo"
         },
         {
-            "businessName": "Delivery Service",
-            "businessTagLine": "Business Tag Line",
-            "email": "info@gmail.com",
-            "phone": "800-555-1234",
-            "url":"myBusiness.com",
-            "imageUrl": "https://julietteETA.github.io/wdd231/chamber/images/business10.svg",
-            "membershipLevel": "2"
+            "itemName": "Light Jewelry",
+            "itemTagLine": "Everything YOU need",
+            "itemDescription": "All types of jewels in one box",
+            "itemContact": "800-555-1234",
+            "itemUrl": "lightJewelry.com",
+            "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/jewelry.webp",
+            "itemLocation": "Lubumbashi D.R. Congo"
         },
         {
-            "businessName": "Find Your House",
-            "businessTagLine": "Business Tag Line",
-            "email": "info@gmail.com",
-            "phone": "800-555-1234",
-            "url":"myBusiness.com",
+            "itemName": "Pizzeria",
+            "itemTagLine": "Enjoy Your meal",
+            "itemDescription": "Your fast food distributor around your zone",
+            "itemContact": "800-555-1234",
+            "itemUrl": "pizzeria.com",
             "imageUrl": "https://julietteETA.github.io/wdd231/chamber/images/business12.svg",
-            "membershipLevel":"1"
-        },
-        {
-            "businessName": "Grocery",
-            "businessTagLine": "Business Tag Line",
-            "email": "info@gmail.com",
-            "phone": "800-555-1234",
-            "url":"myBusiness.com",
-            "imageUrl": "https://julietteETA.github.io/wdd231/chamber/images/business5.png",
-            "membershipLevel": "3"
+            "itemLocation": "Bunia D.R. Congo"
         }
     ]
 }
