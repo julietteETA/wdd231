@@ -24,6 +24,8 @@ function displayItems(items) {
         img.src = item.imageUrl;
         img.alt = item.name;
         img.loading = "lazy";
+        img.width = "5";
+        img.height = "5";
         figure.appendChild(img);
 
         const address = document.createElement("p");
