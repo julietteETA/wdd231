@@ -1,46 +1,88 @@
-//Select html element
-const myTown = document.querySelector("#myTown");
-const myDescription = document.querySelector("#myDescription");
-const myTemperature = document.querySelector("#myTemperature");
-const myGraphic = document.querySelector("#myGraphic");
+const apiKey = '12943bc9e011ada54f596d5912a324ce';
+const lat = -4.325;
+const lon = 15.3222;
+const units = 'metric'; 
 
-//Create required variables for the url
-const myKey = "81f9f02bc2d697834d24bfa597ad2939";
-const myLat = "-4.412745697431147";
-const myLong = "15.268743837589717";
-//Construct a full path literal
-const myURL = `https://api.openweathermap.org/data/2.5/weather?lat={myLat}&lon={myLong}&appid={myKey}`;
+const currentWeatherUrl = `https://openweathermap.org{lat}&lon=${lon}&units=${units}&appid=${apiKey}`;
+const forecastUrl = `https://openweathermap.org{lat}&lon=${lon}&units=${units}&appid=${apiKey}`;
 
-//Try to grab the current weather data
-async function apiFetch() {
-
-} {
+async function loadWeatherDashboard() {
     try {
-        const response = await fetch(myURL);
-        if (response.ok) {
-            const data = await response.json();
-            console.log(data); //testing only
-            displayResults(data);
-        } else {
-            throw Error(await response.text());
+        // 1. Trigger both API requests concurrently
+        const [currentResponse, forecastResponse] = await Promise.all([
+            fetch(currentWeatherUrl),
+            fetch(forecastUrl)
+        ]);
+
+        // 2. Verify both responses succeeded
+        if (!currentResponse.ok || !forecastResponse.ok) {
+            throw new Error('One or more weather endpoints failed to respond');
         }
+
+        // 3. Parse both JSON payloads concurrently
+        const [currentData, forecastData] = await Promise.all([
+            currentResponse.json(),
+            forecastResponse.json()
+        ]);
+
+        // 4. Render UI sections
+        renderCurrentWeather(currentData);
+        renderForecast(forecastData);
+
     } catch (error) {
-        console.log(error);
+        console.error('Asynchronous weather error:', error);
+        document.getElementById('description').textContent = 'Unable to load weather data.';
     }
 }
 
-//Display the Json dta into the web page
-function displayResults(data) {
+function renderCurrentWeather(data) {
+    const tempUnit = units === 'metric' ? '°C' : '°F';
+    const temp = Math.round(data.main.temp);
+    const desc = data.weather.description;
+    const icon = data.weather.icon;
 
-    myTown.innerHTML = data.name;
-    myDescription.innerHTML = data.weather[0].description;
-    myTemperature.innerHTML = `${Math.round(data.main.temp)}&deg;F`;
-    const iconSrc = `https://openweathermap.org{data.weather[0].icon}@2x.png`;
-    myGraphic.setAttribute("src", iconSrc);
-    myGraphic.setAttribute("alt", data.weather[0].description);
+    const graphic = document.getElementById('graphic');
+    graphic.src = `https://openweathermap.org${icon}@2x.png`;
+    graphic.alt = desc;
 
-
+    document.getElementById('temperature').textContent = `Current Temp: ${temp}${tempUnit}`;
+    document.getElementById('description').textContent =
+        desc.charAt(0).toUpperCase() + desc.slice(1);
 }
-//START THE PROCESS
-apiFetch();
+
+function renderForecast(data) {
+    const tempUnit = units === 'metric' ? '°C' : '°F';
+    const forecastContainer = document.getElementById('forecast');
+    forecastContainer.innerHTML = '';
+
+    const today = new Date().toISOString().split('T');
+
+    const threeDayForecast = data.list
+        .filter(item => item.dt_txt.includes('12:00:00') && !item.dt_txt.startsWith(today))
+        .slice(0, 3);
+
+    threeDayForecast.forEach(day => {
+        const date = new Date(day.dt * 1000);
+        const dayLabel = date.toLocaleDateString('en-US', {
+            weekday: 'short',
+            month: 'short',
+            day: 'numeric'
+        });
+        const dayTemp = Math.round(day.main.temp);
+        const dayIcon = day.weather.icon;
+        const dayDesc = day.weather.description;
+
+        const dayCard = document.createElement('div');
+        dayCard.classList.add('forecast-day');
+        dayCard.innerHTML = `
+      <p><strong>${dayLabel}</strong></p>
+      <img src="https://openweathermap.org${dayIcon}.png" alt="${dayDesc}" loading="lazy">
+      <p>${dayTemp}${tempUnit}</p>
+    `;
+        forecastContainer.appendChild(dayCard);
+    });
+}
+
+// Execute async pipeline
+loadWeatherDashboard();
 
