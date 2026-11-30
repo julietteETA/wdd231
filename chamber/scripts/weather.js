@@ -42,7 +42,7 @@ function renderCurrentWeather(data) {
     const icon = data.weather.icon;
 
     const graphic = document.getElementById('graphic');
-    graphic.src = `https://openweathermap.org${icon}@2x.png`;
+    graphic.src = `https://api.openweathermap.org${icon}@2x.png`;
     graphic.alt = desc;
 
     document.getElementById('temperature').textContent = `Current Temp: ${temp}${tempUnit}`;
