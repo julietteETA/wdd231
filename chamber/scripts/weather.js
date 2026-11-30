@@ -1,10 +1,10 @@
-const apiKey = '12943bc9e011ada54f596d5912a324ce';
+const apiKey = "82de56e8552be8b96d95971589f2e227";
 const lat = -4.325;
 const lon = 15.3222;
-const units = 'metric'; 
+const units = "metric"; 
 
-const currentWeatherUrl = `https://openweathermap.org{lat}&lon=${lon}&units=${units}&appid=${apiKey}`;
-const forecastUrl = `https://openweathermap.org{lat}&lon=${lon}&units=${units}&appid=${apiKey}`;
+const currentWeatherUrl = `https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={apiKey}`;
+
 
 async function loadWeatherDashboard() {
     try {
