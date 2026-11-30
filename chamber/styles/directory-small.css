@@ -360,6 +360,8 @@ footer img{
     
     color: var(--color1);
 }
+
+
 .kin{
     display: grid;
     grid-template-rows: 50px 150px;
