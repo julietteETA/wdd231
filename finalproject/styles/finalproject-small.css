@@ -75,12 +75,22 @@ h1, h2{
     background-color: var(--color);
     color: var(--color1);
 }
+h3{
+    align-items: flex-start;
+}
 p{
 text-align: left;
 margin: 0.50rem;
 }
 span{
     font-weight: bold;
+}
+a{
+    color: var(--color2);
+}
+a:hover{
+    font-weight: bolder;
+    transition: 10ms;
 }
 
 /*1. Header design*/
