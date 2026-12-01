@@ -25,10 +25,10 @@ body {
     font-style: normal;
     text-align: center;
 }
-.hero1 img {
-filter: brightness(60%);
-
+/*.hero img{
+    position: relative;
 }
+
 h1 {
     font-size: 72px;
     top: 50%;
@@ -41,7 +41,7 @@ h1 {
     z-index: 2;
    
 
-}
+}*/
 
 
 
@@ -63,18 +63,36 @@ header {
 header,
 main {
     margin: 0 auto;
+    
+}
+
+.name {
+    font-size: 24px;
+    font-weight: bolder;
+}
+
+h1, h2{
+    background-color: var(--color);
+    color: var(--color1);
+}
+p{
+text-align: left;
+margin: 0.50rem;
+}
+span{
+    font-weight: bold;
 }
 
 /*1. Header design*/
-.hero {
+/*.hero {
     display: flex;
     align-items: center;
     flex: 1 1 100%;
 
-}
+}*/
 
 /*Hamburger effect in the header */
-#menu {
+/*#menu {
     display: block;
     font-size: 3rem;
     font-weight: 700;
@@ -94,7 +112,7 @@ main {
 /* nav tag design */
 
 
-nav {
+/*nav {
     display: flex;
     background-color: var(--color-var);
 
@@ -152,7 +170,7 @@ nav {
 }
 
 
-/* When the button is clicked - the open class is toggled*/
+/* When the button is clicked - the open class is toggled
 .show li {
     display: block;
 
@@ -162,12 +180,14 @@ nav {
     content: "💡";
 
 }
-/*2. Main design */
+/*2. Main design */*/
 
 main {
     max-width: 800px;
     margin: 0 auto;
 }
+
+/*
 
 .card{
     display: flex;
@@ -180,15 +200,13 @@ main {
 }
 .card1 img{
     width: 50%;
-}
+}*/
 
 
 /*3. Footer design*/
 
-
 footer {
     display: flex;
-
     align-items: center;
   
 
@@ -198,6 +216,9 @@ footer img {
     margin: 5%;
     width: 50%;
 
+}
+.socialmedia{
+    display: flex;
 }
 
 #lastmodified {
