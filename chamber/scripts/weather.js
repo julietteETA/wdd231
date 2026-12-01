@@ -3,8 +3,8 @@ const lat = -4.325;
 const lon = 15.3222;
 const units = "metric"; 
 
-const currentWeatherUrl = `https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={apiKey}`;
-
+const currentWeatherUrl = `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&appid=${apiKey}`;
+const forecastUrl = `https://api.openweathermap.org{lat}&lon=${lon}&units=${units}&appid=${apiKey}`;
 
 async function loadWeatherDashboard() {
     try {
@@ -38,11 +38,11 @@ async function loadWeatherDashboard() {
 function renderCurrentWeather(data) {
     const tempUnit = units === 'metric' ? '°C' : '°F';
     const temp = Math.round(data.main.temp);
-    const desc = data.weather.description;
-    const icon = data.weather.icon;
+    const desc = data.weather[0].description;
+    const icon = data.weather[0].icon;
 
     const graphic = document.getElementById('graphic');
-    graphic.src = `https://api.openweathermap.org${icon}@2x.png`;
+    graphic.src = `https://api.openweathermap.org{icon}@2x.png`;
     graphic.alt = desc;
 
     document.getElementById('temperature').textContent = `Current Temp: ${temp}${tempUnit}`;
