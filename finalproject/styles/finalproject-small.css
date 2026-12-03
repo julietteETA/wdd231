@@ -197,7 +197,7 @@ a:hover{
 /*2. Main design */
 
 main {
-    max-width: 800px;
+    max-width: 500px;
     margin: 0 auto;
 }
 
@@ -221,6 +221,7 @@ main {
 }*/
 .wireframe {
     display: flex;
+    flex-direction: column;
 }
 
 .wireframe img{
