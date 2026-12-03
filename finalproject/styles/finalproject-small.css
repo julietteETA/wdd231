@@ -212,9 +212,21 @@ main {
 .card1 img{
     width: 50%;
 }*/
+.wireframe {
+    display: flex;
+}
 
+.wireframe img{
+    width: 300px;
+}
+.wireframe p {
+    text-align: center;
+   
+}
 
 /*3. Footer design*/
+
+
 
 footer {
     display: flex;
