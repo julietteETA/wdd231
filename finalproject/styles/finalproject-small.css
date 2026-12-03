@@ -1,6 +1,6 @@
 /*General design*/
 * {
-    width: 100%;
+    
     height: auto;
     margin: 0;
     padding:0;
@@ -232,13 +232,16 @@ main {
    
 }
 
+
 /*3. Footer design*/
 
 
 
 footer {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     align-items: center;
+    
   
 
 }
