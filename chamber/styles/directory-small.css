@@ -24,6 +24,7 @@ body {
     font-weight: 401;
     font-style: normal;
     text-align: center;
+    
 }
 
 h1 {
@@ -39,6 +40,7 @@ header,
 footer {
     color: var(--color1);
     background-color: var(--color);
+   
 
 }
 
@@ -654,6 +656,10 @@ button:hover {
 
     /*DISCOVERY*/
 
+   .discover{
+    max-width: 400px;
+   }
+
 /*1. For each card */
 
 .itemCard-1 {
@@ -708,6 +714,7 @@ button:hover {
     border: 10px;
     padding: 1rem;
     box-shadow: 0 2px 6px var(--color-var);
+  
 }
 
 .discovery-card img {
@@ -730,7 +737,7 @@ button:hover {
 /*Local storage info*/
 
 .visit-banner {
-    max-width: 1600px;
+  
     margin: 0 auto 1.25rem auto;
     padding: 0.75rem 1rem;
     background-color: #e0e7ff;

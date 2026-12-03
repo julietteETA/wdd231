@@ -1,4 +1,7 @@
 @media (min-width: 641px ) and (max-width:1024px) {
+    .discover{
+        max-width: 700px;
+    }
     .discovery-card {
         grid-template-columns: 1fr 1fr;
         grid-template-areas:

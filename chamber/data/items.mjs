@@ -6,7 +6,7 @@ export const items =
             "description": "sell all types of clothes, from classy to casual clothes",
             "contact": "800-555-1234",
             "url": "theDresser.com",
-            "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/clothes-item.jpg",
+             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/jewelry-item.webp",
            
         },
         {
