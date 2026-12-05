@@ -8,7 +8,6 @@
             "price": "30500 FC",
             "url":"https://form.jotform.com/263203282512548",
             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/spot1.webp",
-
             "fishPurchaseType": "brut",
             "rate":"3"
 

@@ -7,7 +7,7 @@ async function loadCard() {
         displayItems(products);
     } catch (error) {
         console.error("Error loading items:", error);
-        container.innerHTML = "<p>Unable to load items at this time.</p>";
+        itemContainer.innerHTML = "<p>Unable to load items at this time.</p>";
     }
 }
 
