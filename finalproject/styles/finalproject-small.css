@@ -304,8 +304,31 @@ figcaption{
 
 }*/
 
+.spotlight{
+    width: 20%;
+    background-color: var(--color);
+    color: var(--color1);
+    font-weight: bold;
+    box-shadow: 0 0 1rem var(--color2);
+}
+
+
 .rate{
-    background-color: var(--color2);
+    
+   
+}
+.product{
+    display: flex;
+    gap: 1rem;
+}
+
+.product img{
+    width: 200px;
+    height: 100px;
+}
+.visit-banner{
+    padding: 1rem;
+
 }
 
 

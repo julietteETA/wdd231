@@ -57,10 +57,18 @@ function displaySpotlights(products) {
             
             </div>
         `;
+        
         if (product.rate === "3") (
-            card.style.backgroundColor = "rgb(0, 88, 77)"
+            card.style.backgroundColor = "rgb(0, 88, 77)" 
+            
+        );
+        if (product.rate === "3") (
+            card.style.color = "rgb(255, 255, 255)"
 
         );
+        
+
+
         if (product.rate === "2") (
             card.style.backgroundColor =" rgb(6, 138, 121)" 
 
