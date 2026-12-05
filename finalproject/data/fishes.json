@@ -3,21 +3,22 @@
     "products" :
     [
         {
-            "fishName": "Dorade",
+            "fishName": "Shrimps",
             "fishCode": "fd001",
             "price": "17500",
             "url":"https://form.jotform.com/263203282512548",
-            "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/business7.svg",
+            "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/spot1.webp",
+
             "fishPurchaseType": "brut",
-            "rate":"1"
+            "rate":"3"
 
         },
         {
-            "fishName": "Dorade",
-            "fishCode": "fd001",
+            "fishName": "Sole Fish",
+            "fishCode": "fd002",
             "price": "17500",
             "url": "https://form.jotform.com/263203282512548",
-            "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/business7.svg",
+            "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/sole.webp",
             "fishPurchaseType": "brut",
             "rate": "2"
         },
