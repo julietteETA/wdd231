@@ -49,7 +49,7 @@ function displayItems(products) {
 
         button.addEventListener("click", () => {
             window.location.href = product.url;
-            button.style.backgroundColor = "rgb(40, 12, 66)";
+            button.style.backgroundColor = "rgb(0, 88, 77)";
             button.style.color = "rgb(255, 255, 255)" 
             button.style.fontWeight = "bolder";
             button.style.transition = "20ms";
