@@ -31,7 +31,7 @@ function displayItems(products) {
         const price = document.createElement("p");
         price.textContent = product.price;
         price.style.fontWeight = "bolder";
-        price.style.fontSize = "48px";
+        price.style.fontSize = "24px";
 
         const description = document.createElement("p");
         description.textContent = product.fishPurchaseType;
