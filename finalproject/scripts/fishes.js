@@ -1,68 +1,68 @@
-const membersUrl = "https://julietteeta.github.io/wdd231/finalproject/data/fishes.json";
-const spotlightContainer = document.querySelector('#member-card');
-const spotlightButton = document.querySelector('#spot');
+const fishesUrl = "https://julietteeta.github.io/wdd231/finalproject/data/fishes.json";
+const spotlightContainer = document.querySelector("#fish-card");
+const spotlightButton = document.querySelector("#spot");
 
 async function loadSpotlights() {
     try {
-        const response = await fetch(membersUrl);
+        const response = await fetch(fishesUrl);
         if (!response.ok) {
             throw new Error(`HTTP error! status: ${response.status}`);
         }
         const data = await response.json();
-        displaySpotlights(data.members);
+        displaySpotlights(data.products);
     } catch (error) {
-        console.error('Error fetching member spotlights:', error);
+        console.error('Error fetching products spotlights:', error);
     }
 }
 
-function displaySpotlights(members) {
+function displaySpotlights(products) {
     // Filter only Silver ("2") and Gold ("3") members
-    const qualifiedMembers = members.filter(member =>
-        member.membershipLevel === "2" || member.membershipLevel === "3"
+    const qualifiedProducts = products.filter(product =>
+        product.rate === "2" || product.rate === "3"
     );
 
     // Randomly shuffle the array
-    for (let i = qualifiedMembers.length - 1; i > 0; i--) {
+    for (let i = qualifiedProducts.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
-        [qualifiedMembers[i], qualifiedMembers[j]] = [qualifiedMembers[j], qualifiedMembers[i]];
+        [qualifiedProducts[i], qualifiedProducts[j]] = [qualifiedProducts[j], qualifiedProducts[i]];
     }
 
     // Select 3 random members (change 3 to 2 if you only want two cards)
-    const selectedSpotlights = qualifiedMembers.slice(0, 3);
+    const selectedSpotlights = qualifiedProducts.slice(0, 3);
 
     // Clear the placeholder "Hello" text
     spotlightContainer.innerHTML = '';
 
     // Create and append the cards
-    selectedSpotlights.forEach(member => {
+    selectedSpotlights.forEach(product => {
         const card = document.createElement('article');
         card.classList.add('spotlight-card');
 
-        const levelLabel = member.membershipLevel === "3" ? "Gold Member 🏅" : "Silver Member🥈  ";
-        const href = member.url.startsWith('http') ? member.url : `https://${member.url}`;
+        const levelLabel = product.rate === "3" ? "Gold 🏅" : "Silver 🥈  ";
+        const href = product.url.startsWith('http') ? product.url : `https://${product.url}`;
 
 
         card.innerHTML = `
             <div class="card-header">
-                <h3>${member.businessName}</h3>
-                <p class="tagline">${member.businessTagLine}</p>
+                <h3>${product.fishName}</h3>
+                <p class="tagline">${product.fishCode}</p>
             </div>
             <div class="card-body">
-                <img src="${member.imageUrl}" alt="${member.businessName} logo" loading="lazy">
+                <img src="${product.imageUrl}" alt="${product.fishName} logo" loading="lazy" width ="5" height ="5">
                 <div class="card-details">
-                    <p><strong>Phone:</strong> ${member.phone}</p>
-                    <p><strong>Website:</strong> <a href="${href}" target="_blank" rel="noopener">${member.url}</a></p>
-                    <span class="badge ${member.membershipLevel === "3" ? 'gold' : 'silver'}">${levelLabel}</span>
+                    <p><strong>Type:</strong> ${product.fishPurchaseType}</p>
+                    <p><strong>More Info:</strong> <a href="${href}" target="_blank" rel="noopener">${product.url}</a></p>
+                    <span class="badge ${product.rate=== "3" ? "gold" : "silver"}">${levelLabel}</span>
                 </div>
             
             </div>
         `;
-        if (member.membershipLevel === "3") (
-            card.style.backgroundColor = "rgb(254, 254, 0)"
+        if (product.rate === "3") (
+            card.style.backgroundColor = "rgb(0, 88, 77)"
 
         );
-        if (member.membershipLevel === "2") (
-            card.style.backgroundColor = "rgb(222, 222, 222)"
+        if (product.rate === "2") (
+            card.style.backgroundColor =" rgb(6, 138, 121)" 
 
         );
 
