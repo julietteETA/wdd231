@@ -48,7 +48,7 @@ function displaySpotlights(products) {
                 <p class="tagline">${product.fishCode}</p>
             </div>
             <div class="card-body">
-                <img src="${product.imageUrl}" alt="${product.fishName} logo" loading="lazy" width ="5" height ="5">
+                <img src="${product.imageUrl}" alt="${product.fishName}" loading="lazy" width ="5" height ="5">
                 <div class="card-details">
                     <p><strong>Type:</strong> ${product.fishPurchaseType}</p>
                     <p><strong>More Info:</strong> <a href="${href}" target="_blank" rel="noopener">${product.url}</a></p>
