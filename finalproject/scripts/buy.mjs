@@ -52,6 +52,7 @@ function displayItems(products) {
             button.style.backgroundColor = "rgb(40, 12, 66)";
             button.style.color = "rgb(255, 255, 255)" 
             button.style.fontWeight = "bolder";
+            button.style.transition = "20ms";
             
         });
 
