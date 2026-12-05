@@ -4,7 +4,7 @@ const itemContainer = document.querySelector("#item-card");
 async function loadCard() {
     try {
         const { products } = await import("../data/fishes.mjs");
-        displayItems(items);
+        displayItems(products);
     } catch (error) {
         console.error("Error loading items:", error);
         container.innerHTML = "<p>Unable to load items at this time.</p>";
