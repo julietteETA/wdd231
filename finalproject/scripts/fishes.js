@@ -40,8 +40,7 @@ function displaySpotlights(products) {
 
         const levelLabel = product.rate === "3" ? "Gold 🏅" : "Silver 🥈  ";
         const href = product.url.startsWith('http') ? product.url : `https://${product.url}`;
-
-
+       
         card.innerHTML = `
             <div class="card-header">
                 <h3>${product.fishName}</h3>
@@ -57,7 +56,7 @@ function displaySpotlights(products) {
             
             </div>
         `;
-        
+
         if (product.rate === "3") (
             card.style.backgroundColor = "rgb(0, 88, 77)" 
             
