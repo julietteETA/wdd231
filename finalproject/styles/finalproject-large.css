@@ -6,7 +6,7 @@
         gap: 1rem;
 
 
-/*
+
     }
 
     .hero img {
@@ -39,13 +39,18 @@
 
     #menu {
         display: none;
-    } */
-
+    } 
+        .hero1p {
     
+            top: 20%;
+            left: 50%;
+           
+        }
+
+ /*main {
+     max-width: 1200px;
+
+ }*/
        
 }
-main {
-    max-width: 1200px;
-    
-}
-}
+

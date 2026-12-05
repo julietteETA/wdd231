@@ -1,67 +1,80 @@
+
 {
-    "fishes": [
+    "products" :
+    [
         {
             "fishName": "Dorade",
             "fishCode": "fd001",
             "price": "17500",
             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/business7.svg",
-            "fishPurchaseType": "brut"
+            "fishPurchaseType": "brut",
+            "rate":"1"
+
         },
         {
             "fishName": "Dorade",
             "fishCode": "fd001",
             "price": "17500",
             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/business7.svg",
-            "fishPurchaseType": "brut"
+            "fishPurchaseType": "brut",
+            "rate": "2"
         },
         {
             "fishName": "Dorade",
             "fishCode": "fd001",
             "price": "17500",
             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/business7.svg",
-            "fishPurchaseType": "brut"
+            "fishPurchaseType": "brut",
+            "rate": "1"
         },
         {
             "fishName": "Dorade",
             "fishCode": "fd001",
             "price": "17500",
             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/business7.svg",
-            "fishPurchaseType": "brut"
+            "fishPurchaseType": "brut",
+            "rate": "1"
+    
         },
         {
             "fishName": "Dorade",
             "fishCode": "fd001",
             "price": "17500",
             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/business7.svg",
-            "fishPurchaseType": "brut"
+            "fishPurchaseType": "brut",
+            "rate": "1"
         },
         {
             "fishName": "Dorade",
             "fishCode": "fd001",
             "price": "17500",
             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/business7.svg",
-            "fishPurchaseType": "brut"
+            "fishPurchaseType": "brut",
+            "rate": "1"
         },
         {
             "fishName": "Dorade",
             "fishCode": "fd001",
             "price": "17500",
             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/business7.svg",
-            "fishPurchaseType": "brut"
+            "fishPurchaseType": "brut",
+            "rate": "1"
         },
         {
             "fishName": "Dorade",
             "fishCode": "fd001",
             "price": "17500",
             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/business7.svg",
-            "fishPurchaseType": "brut"
+            "fishPurchaseType": "brut",
+            "rate": "1"
         },
         {
             "fishName": "Dorade",
             "fishCode": "fd001",
             "price": "17500",
             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/business7.svg",
-            "fishPurchaseType": "brut"
+            "fishPurchaseType": "brut",
+            "rate": "1"
         }
     ]
 }

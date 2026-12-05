@@ -1,9 +1,9 @@
 /*General design*/
 * {
-    
+    width: 100%;
     height: auto;
     margin: 0;
-    padding:0;
+    padding: 0;
     box-sizing: border-box;
 
 
@@ -12,9 +12,9 @@
 :root {
     --color2: rgb(6, 138, 121);
     --color: rgb(0, 88, 77);
-        
+
     --color1: rgb(255, 255, 255);
-    --color3: rgb(34, 33, 33);
+    --color3: rgb(0, 0, 0);
     --color4: rgb(240, 240, 0);
 }
 
@@ -25,23 +25,39 @@ body {
     font-style: normal;
     text-align: center;
 }
-/*.hero img{
+
+.hero img {
     position: relative;
+}
+.title{
+    font-size:xx-large;
 }
 
 h1 {
-    font-size: 72px;
-    top: 50%;
+   
+    top: 10%;
     left: 50%;
     transform: translate(-50%, -50%);
     text-align: left;
     position: absolute;
-    color: var(--color4);
-    box-shadow: 0 0 1rem var(--color2) ;
+    box-shadow: 0 0 1rem var(--color2);
     z-index: 2;
-   
 
-}*/
+
+}
+.hero1p{
+
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: left;
+    font-weight:500 ;
+    position: absolute;
+    color: var(--color3);
+    background-color: var(--color2);
+    box-shadow: 0 0 1rem var(--color2);
+    z-index: 2;
+}
 
 
 
@@ -58,10 +74,10 @@ header {
     box-shadow: 0 0 30px var(--color3);
 
 }
-header img{
-    width: 10%;
-}
-header span{
+
+
+
+header span {
     color: var(--color1);
 }
 
@@ -69,46 +85,54 @@ header span{
 header,
 main {
     margin: 0 auto;
+
+}
+
+/*.name {
+    font-size: 24px;
+    font-weight: bolder;
+}*/
+
+h1,
+h2 {
+    background-color: var(--color);
+    color: var(--color1);
+    box-shadow: 0 0 1rem var(--color2);
     
 }
 
-.name {
-    font-size: 24px;
-    font-weight: bolder;
-}
-
-h1, h2{
-    background-color: var(--color);
-    color: var(--color1);
-}
-h3{
+h3 {
     align-items: flex-start;
 }
-p{
-text-align: left;
-margin: 0.50rem;
-}
-span{
-    font-weight: bold;
-}
-a{
-    color: var(--color2);
-}
-a:hover{
-    font-weight: bolder;
-    transition: 10ms;
+
+/*p {
+    text-align: left;
+    margin: 0.50rem;
 }
 
+span {
+    font-weight: bold;
+}
+
+a {
+    color: var(--color2);
+}
+
+a:hover {
+    font-weight: bolder;
+    transition: 10ms;
+}*/
+
 /*1. Header design*/
-/*.hero {
+.hero {
     display: flex;
     align-items: center;
     flex: 1 1 100%;
 
-}*/
+}
 
 /*Hamburger effect in the header */
-/*#menu {
+#menu {
     display: block;
     font-size: 3rem;
     font-weight: 700;
@@ -128,7 +152,7 @@ a:hover{
 /* nav tag design */
 
 
-/*nav {
+nav {
     display: flex;
     background-color: var(--color-var);
 
@@ -186,7 +210,7 @@ a:hover{
 }
 
 
-/* When the button is clicked - the open class is toggled
+/* When the button is clicked - the open class is toggled*/
 .show li {
     display: block;
 
@@ -196,23 +220,57 @@ a:hover{
     content: "💡";
 
 }
-    */
+
 /*2. Main design */
 
-main {
+/*main {
     max-width: 500px;
     margin: 0 auto;
 }
 
-.purpose img{
+.purpose img {
     width: 10%;
+}*/
+
+.hero1 {
+    overflow: hidden;
+    /* Hides the zoomed edges */
+    position: relative;
+    
 }
 
-/*
+.fish {
+   
+    object-fit: cover;
+    /* Start slightly zoomed in to prevent edge gaps */
+    transform: scale(1.08);
+    animation: waterBob 8s ease-in-out infinite;
+}
+
+@keyframes waterBob {
+
+    0%,
+    100% {
+        transform: scale(1.08) translate(0px, 0px) rotate(0deg);
+    }
+
+    25% {
+        transform: scale(1.1) translate(-10px, -6px) rotate(0.4deg);
+    }
+
+    50% {
+        transform: scale(1.08) translate(0px, -12px) rotate(0deg);
+    }
+
+    75% {
+        transform: scale(1.1) translate(10px, -6px) rotate(-0.4deg);
+    }
+}
 
 .card{
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-rows: 30px 200px;
+    
 }
 .card1{
     display: grid;
@@ -220,19 +278,34 @@ main {
     background-color: var(--color2);
 }
 .card1 img{
-    width: 50%;
-}*/
+    width: 80%;
+    height: 60%;
+   
+}
+figcaption{
+    font-weight: bolder;
+   
+
+}
+
+
+/*
 .wireframe {
     display: flex;
     flex-direction: column;
 }
 
-.wireframe img{
+.wireframe img {
     width: 300px;
 }
+
 .wireframe p {
     text-align: center;
-   
+
+}*/
+
+.rate{
+    background-color: var(--color2);
 }
 
 
@@ -244,8 +317,8 @@ footer {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     align-items: center;
-    
-  
+
+
 
 }
 
@@ -254,9 +327,11 @@ footer img {
     width: 50%;
 
 }
-.socialmedia{
+
+.socialmedia {
     display: flex;
 }
 
 #lastmodified {
-    color: var(--color1);}
+    color: var(--color1);
+}
