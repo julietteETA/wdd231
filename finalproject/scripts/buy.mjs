@@ -6,7 +6,7 @@ async function loadCard() {
         const { products } = await import("../data/fishes.mjs");
         displayItems(products);
     } catch (error) {
-        console.error("Error loading items:", error);
+        console.error("Error loading products:", error);
         itemContainer.innerHTML = "<p>Unable to load items at this time.</p>";
     }
 }
@@ -37,16 +37,17 @@ function displayItems(products) {
         const contact = document.createElement("p");
         contact.textContent = product.fishCode;
 
-        const url = document.createElement("p");
+        const url = document.createElement("a");
         url.textContent = product.url;
         url.style.fontStyle = "italic";
-        url.style.color = "rgb(22, 0, 54)"
+        url.style.color = "rgb(52, 2, 127)"
 
 
 
         const button = document.createElement("button");
         button.type = "button";
         button.textContent = "learn more";
+        button.style.color = "rgb(22, 0, 54)"
 
         itemCard.append(title, figure, price, description,contact, url, button);
         itemContainer.appendChild(itemCard);

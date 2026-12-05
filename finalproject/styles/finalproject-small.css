@@ -33,7 +33,7 @@ body {
     font-size:xx-large;
 }
 
-h1 {
+.index {
    
     top: 10%;
     left: 50%;
@@ -42,6 +42,9 @@ h1 {
     position: absolute;
     box-shadow: 0 0 1rem var(--color2);
     z-index: 2;
+    background-color: var(--color);
+    color: var(--color1);
+    box-shadow: 0 0 1rem var(--color2);
 
 
 }
@@ -57,6 +60,7 @@ h1 {
     background-color: var(--color2);
     box-shadow: 0 0 1rem var(--color2);
     z-index: 2;
+
 }
 
 
@@ -93,12 +97,15 @@ main {
     font-weight: bolder;
 }*/
 
-h1,
+
 h2 {
     background-color: var(--color);
     color: var(--color1);
     box-shadow: 0 0 1rem var(--color2);
     
+}
+.buy{
+    background-color: none;
 }
 
 h3 {
@@ -335,6 +342,83 @@ figcaption{
     padding: 1rem;
 
 }
+
+
+/* BUY PAGE*/
+
+/*1. For each card */
+
+.itemCard-1 {
+    grid-area: card1;
+}
+
+.itemCard-2 {
+    grid-area: card2;
+}
+
+.itemCard-3 {
+    grid-area: card3;
+}
+
+.itemCard-4 {
+    grid-area: card4;
+}
+
+.itemCard-5 {
+    grid-area: card5;
+}
+
+.itemCard-6 {
+    grid-area: card6;
+}
+
+.itemCard-7 {
+    grid-area: card7;
+}
+
+.itemCard-8 {
+    grid-area: card8;
+}
+
+/*card styling*/
+
+.buy-card {
+
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "card1"
+        "card2"
+        "card3"
+        "card4"
+        "card5"
+        "card6"
+        "card7"
+        "card8";
+    background-color: var(--color1);
+    border: 10px;
+    padding: 1rem;
+    box-shadow: 0 2px 6px var(--color-var);
+
+}
+
+.buy-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.buy-card button {
+    padding: 0.5rem 1rem;
+    background-color: var(--color-var);
+    color: var(--color1);
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform: capitalize;
+}
+
+
 
 
 /*3. Footer design*/
