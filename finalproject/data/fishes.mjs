@@ -43,7 +43,7 @@
         {
             "fishName": " Pret à Epicer (ready to cook) ",
             "fishCode": "fd004",
-            "price": "23000",
+            "price": "23000 FC",
             "url": "https://form.jotform.com/263203282512548",
             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/pret-a-epice.webp",
             "fishPurchaseType": "flexible",
@@ -52,7 +52,7 @@
         {
             "fishName": "Tilapia fish",
             "fishCode": "fd005",
-            "price": "19500",
+            "price": "19500 FC",
             "url": "https://form.jotform.com/263203282512548",
             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/tilapia.webp",
             "fishPurchaseType": "brut",

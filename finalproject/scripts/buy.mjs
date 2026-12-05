@@ -30,6 +30,8 @@ function displayItems(products) {
 
         const price = document.createElement("p");
         price.textContent = product.price;
+        price.style.fontWeight = "bolder";
+        price.style.fontSize = "48px";
 
         const description = document.createElement("p");
         description.textContent = product.fishPurchaseType;
@@ -37,19 +39,23 @@ function displayItems(products) {
         const contact = document.createElement("p");
         contact.textContent = product.fishCode;
 
-        const url = document.createElement("a");
-        url.textContent = product.url;
-        url.style.fontStyle = "italic";
-        url.style.color = "rgb(52, 2, 127)"
-
-
 
         const button = document.createElement("button");
         button.type = "button";
-        button.textContent = "learn more";
-        button.style.color = "rgb(22, 0, 54)"
+        button.textContent = "Learn More";
+        button.style.color = "rgb(9, 3, 17)"
+        button.style.fontWeight = "bold";
+        
 
-        itemCard.append(title, figure, price, description,contact, url, button);
+        button.addEventListener("click", () => {
+            window.location.href = product.url;
+            button.style.backgroundColor = "rgb(40, 12, 66)";
+            button.style.color = "rgb(255, 255, 255)" 
+            button.style.fontWeight = "bolder";
+            
+        });
+
+        itemCard.append(title, figure, price, description,contact, button);
         itemContainer.appendChild(itemCard);
         
     });
