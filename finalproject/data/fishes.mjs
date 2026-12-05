@@ -41,7 +41,7 @@
     
         },
         {
-            "fishName": " Pret à Epicer (ready to cook) ",
+            "fishName": " Pret à Epicer  ",
             "fishCode": "fd004",
             "price": "23000 FC",
             "url": "https://form.jotform.com/263203282512548",
@@ -86,7 +86,7 @@
             "rate": "3"
         },
         {
-            "fishName": "Poissons Epicés (Spicy Fish)",
+            "fishName": "Spicy Fish",
             "fishCode": "fd008",
             "price": "25000 FC",
             "url": "https://form.jotform.com/263203282512548",
@@ -95,7 +95,7 @@
             "rate": "3"
         },
         {
-            "fishName": "Contre-Filet de Capitaine",
+            "fishName": "Contre-Filet",
             "fishCode": "fd009",
             "price": "5000 FC",
             "url": "https://form.jotform.com/263203282512548",
