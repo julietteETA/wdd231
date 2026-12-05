@@ -306,10 +306,15 @@ figcaption{
 
 .spotlight{
     width: 20%;
-    background-color: var(--color);
-    color: var(--color1);
+    background-color: grey;
+    
     font-weight: bold;
     box-shadow: 0 0 1rem var(--color2);
+}
+.spotlight:hover {
+    transition: 10ms;
+    color: var(--color1);
+    background-color: var(--color);
 }
 
 
