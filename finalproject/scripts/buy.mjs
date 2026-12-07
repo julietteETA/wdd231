@@ -66,7 +66,26 @@ loadCard();
 
 //Respond to the main navigation menu items by filtering and displaying the products as follows:
 
-// Brut 
+filterLinks.forEach((link) => {
+    link.addEventListener("click", (e) => {
+        e.preventDefault(); 
+
+        // Update active state on filter menu links
+        filterLinks.forEach((item) => item.classList.remove("active"));
+        link.classList.add("active");
+
+        const filterType = link.dataset.filter.toLowerCase();
+
+        if (filterType === "all") {
+            displayItems(products);
+        } else {
+            const filteredProducts = products.filter(
+                (product) => product.fishPurchaseType.trim().toLowerCase() === filterType
+            );
+            displayItems(filteredProducts);
+        }
+    });
+});
 
 
 
