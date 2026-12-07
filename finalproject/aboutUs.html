@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Juliette Phemba Ngoma">
     <meta name="description" content=" WebsiteSite  for fishes distribution around Democratic Republic of Congo">
-    <title>Fishy DRC About Us</title>
+    <title>About Us Fishy DRC </title>
     <link rel="icon" href="https://julietteETA.github.io/wdd231/images/favicon.ico">
     <meta property="og:title" content="FISHY DR Congo">
     <meta property="og:description"
@@ -17,7 +17,6 @@
     <link rel="stylesheet" href="styles/finalproject-large.css">
     <script src="scripts/date.js" defer></script>
     <script src="scripts/navigation.js" defer></script>
-    <script src="scripts/fishes.js" defer></script>
     <script src="scripts/visit.js" defer></script>
 </head>
 <body>
@@ -48,17 +47,14 @@
             Our products varies from sea or rivers, agriculture and diverse other local production.🌟🌟🌟🌟🌟🌟🌟</p>
         </section> 
         <section>
-            <h2> Contact Us</h2>
+            <h2> Register to receive news of latest products </h2>
             <form action="thankyou.html" method="get">
                 <label for="firstname">First Name:</label>
                 <input type="text" id="firstname" name="firstName" title="Enter your first name" autocomplete="given-name" required>
             
                 <label for="lastname">Last Name:</label>
                 <input type="text" id="lastname" name="lastName" title="Enter your last name" autocomplete="family-name" required>
-            
-                <label for="organizationtitle">Organization Title:</label>
-                <input type="text" id="organizationtitle" name="organizationTitle" title="Enter your organization title"
-                    autocomplete="organization-title" pattern="[A-Za-z\- ]{7,}">
+        
             
                 <label for="emailaddress">Email Address:</label>
                 <input type="email" id="emailaddress" name="emailAddress" title="Enter your email address" autocomplete="email"
@@ -68,28 +64,25 @@
                 <input type="tel" id="mobilephonenumber" name="mobilePhoneNumber" title="Enter your mobile phone number"
                     autocomplete="tel" required>
             
-                <label for="organization'sname">Organization Name:</label>
-                <input type="text" id="organization'sname" name="organization'sName"
-                    title="Enter your business or organization's name" autocomplete="organization" required>
             
-                <label for="membershiplevel">Client Level</label>
-                <select name="membershipLevel" id="membershiplevel" title="Select a membership level" required>
-                    <option value="" disabled selected> Select a membership level</option>
-                    <option value="np"> NP Membership (Non-Profit - No Fee) </option>
-                    <option value="bronze">Bronze Membership</option>
-                    <option value="silver">Silver Membership</option>
-                    <option value="gold">Gold Membership</option>
+                <label for="productType">Product Type</label>
+                <select name="ProductType" id="productType" title="Select a Product Type" required multiple>
+                    <option value="" disabled selected> Select a Product Type</option>
+                    <option value="sea foods"> Sea Foods </option>
+                    <option value="meat">Meat</option>
+                    <option value="special">Special</option>
+                    
                 </select>
             
-                <label for="organization'sdescription">Request Description:
-                    <textarea id="organization'sdescription" title="Provide a brief description of business or your organization"
-                        name="organization'sDescription" rows="5"></textarea>
+                <label for="suggestion">Suggestion:
+                    <textarea id="suggestion" title="what can we improve?"
+                        name="suggestion" rows="3"></textarea>
                 </label>
             
             
                 <input type="hidden" id="timestamp" name="timestamp">
             
-                <input type="submit" value="Join Us">
+                <input type="submit" value="Subscribe">
             
             </form>
         </section>

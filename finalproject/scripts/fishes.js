@@ -38,7 +38,7 @@ function displaySpotlights(products) {
         const card = document.createElement('article');
         card.classList.add('spotlight-card');
 
-        const levelLabel = product.rate === "3" ? "Gold 🏅" : "Silver 🥈  ";
+        const levelLabel = product.rate === "3" ? "🌟🌟🌟🌟🌟" : "🌟🌟🌟";
         const href = product.url.startsWith('http') ? product.url : `https://${product.url}`;
        
         card.innerHTML = `
@@ -51,25 +51,25 @@ function displaySpotlights(products) {
                 <div class="card-details">
                     <p><strong>Type:</strong> ${product.fishPurchaseType}</p>
                     <p><strong>More Info:</strong> <a href="${href}" target="_blank" rel="noopener">${product.url}</a></p>
-                    <span class="badge ${product.rate=== "3" ? "gold" : "silver"}">${levelLabel}</span>
+                    <span class="badge ${product.rate === "3" ? "🌟🌟🌟🌟🌟" : "🌟🌟🌟"}">${levelLabel}</span>
                 </div>
             
             </div>
         `;
 
         if (product.rate === "3") (
-            card.style.backgroundColor = "rgb(0, 88, 77)" 
+            card.style.backgroundColor = "rgb(250, 240, 196)" 
             
         );
         if (product.rate === "3") (
-            card.style.color = "rgb(255, 255, 255)"
+            card.style.color = "rgb(0, 0, 0)"
 
         );
         
 
 
         if (product.rate === "2") (
-            card.style.backgroundColor =" rgb(6, 138, 121)" 
+            card.style.backgroundColor =" rgb(211, 211, 211)" 
 
         );
 
@@ -87,4 +87,4 @@ loadSpotlights();
 //  refresh random spotlights when the button is clicked
 if (spotlightButton) {
     spotlightButton.addEventListener('click', loadSpotlights);
-}
+};

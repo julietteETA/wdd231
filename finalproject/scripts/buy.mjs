@@ -64,4 +64,16 @@ function displayItems(products) {
 
 loadCard();
 
+//Respond to the main navigation menu items by filtering and displaying the products as follows:
+
+// Brut 
+
+
+
+
+
+
+
+
+
 

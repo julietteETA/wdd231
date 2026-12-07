@@ -161,7 +161,7 @@ a:hover {
 
 nav {
     display: flex;
-    background-color: var(--color-var);
+   
 
 }
 
@@ -171,6 +171,8 @@ nav {
     flex-direction: column;
 
 }
+
+
 
 .navigation li {
     display: none;
@@ -345,6 +347,38 @@ figcaption{
 
 
 /* BUY PAGE*/
+.buy-li {
+    display: flex;
+    list-style: none;
+}
+.buy-li a {
+    display: block;
+    color: var(--color3);
+    background-color: var(--color2);
+    text-align: center;
+    padding: 0.5rem;
+    margin: 1rem;
+    width: 70%;
+    font-size: larger;
+    text-decoration: none;
+
+
+}
+
+
+
+
+
+.buy-li a:hover {
+    border: 1px solid var(--color1);
+    background-color: var(--color);
+    color: var(--color1);
+    font-weight: bolder;
+    font-style: oblique;
+    transition-duration: 0.5s;
+
+}
+
 
 /*1. For each card */
 
@@ -422,9 +456,10 @@ figcaption{
 /* ABOUT US PAGE*/
 
 form {
-    text-align: left;
+    text-align:left;
     padding: 1rem;
     font-weight: bold;
+    
 }
 
 form label {
@@ -450,12 +485,13 @@ form textarea {
 
 
 input[type="submit"] {
-    background-color: var(--color-var);
+    background-color: var(--color);
     color: var(--color1);
     font-size: large;
     font-weight: bold;
     width: 40%;
     border-radius: 10px;
+   
 
 
 
@@ -474,6 +510,7 @@ input:required {
 input:required:valid {
     border-bottom: solid 8px green;
 }
+
 
 
 

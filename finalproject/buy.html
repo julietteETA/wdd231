@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Juliette Phemba Ngoma">
     <meta name="description" content="Site plan assignment for fishes distribution around Democratic Republic of Congo">
-    <title>BUY Fishy DRC
+    <title>Buy Fishy DRC
     </title>
     <link rel="icon" href="https://julietteETA.github.io/wdd231/images/favicon.ico">
     <meta property="og:title" content="FISHY DR Congo">
@@ -20,6 +20,7 @@
     <script src="scripts/date.js" defer></script>
     <script src="scripts/navigation.js" defer></script>
     <script src="scripts/buy.mjs" type="module" defer></script>
+    <script src="scripts/buy-filter.js" defer></script>
     <script src="scripts/visit.js" defer></script>
 </head>
 <body>
@@ -38,13 +39,24 @@
                 <li><a href="index.html" id="home" class="active">Home</a></li>
                 <li><a href="aboutus.html" >About Us</a></li>
                 <li><a href="buy.html" id="buy">Buy</a></li>
+                    
                 <li><a href="job.html" id="Opportunity">Job Opportunities</a></li>
                 
             </ul>
         </nav>
     </header>
-    <main>
+    <main >
         <h1 class="buy">BUY your products</h1>
+           <nav id="filter-menu">
+                <ul class="buy-li">
+                    <li><a href="#" data-filter="all" class="active">All</a></li>
+                    <li><a href="#" data-filter="brut">Brut</a></li>
+                    <li><a href="#" data-filter="flexible">Flexible</a></li>
+                    <li><a href="#" data-filter="limited">Limited</a></li>
+                    
+                </ul>
+           </nav>
+        <div id="card-item"></div>
 
         <div id="item-card" class="buy-card"></div>
 
