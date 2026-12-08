@@ -1,5 +1,5 @@
 const jobContainer = document.querySelector("#job-cards");
-const jsonUrl = "https://julietteeta.github.io/wdd231/chamber/data/members.json";
+const jsonUrl = "https://julietteeta.github.io/wdd231/chamber/data/opportunity.json";
 
 async function loadOpportunities() {
     try {
@@ -11,7 +11,7 @@ async function loadOpportunities() {
 
         const data = await response.json();
         
-        displayJobs(data.opprortunities);
+        displayJobs(data.opportunities);
     } catch (error) {
         console.error("Error loading job opportunities:", error);
         jobContainer.innerHTML = "<p>Unable to load job opportunities at this time.</p>";
