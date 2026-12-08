@@ -1,5 +1,5 @@
 const jobContainer = document.querySelector("#job-cards");
-const jsonUrl = "https://julietteeta.github.io/wdd231/chamber/data/opportunity.json";
+const jsonUrl = "https://julietteeta.github.io/wdd231/finalproject/data/opportunity.json";
 
 async function loadOpportunities() {
     try {
