@@ -33,6 +33,8 @@ function displayJobs(jobs) {
         img.src = job.imageUrl;
         img.alt = job.jobName;
         img.loading = "lazy";
+        img.width = "5";
+        img.height = "5";
         figure.appendChild(img);
 
         const salary = document.createElement("p");
