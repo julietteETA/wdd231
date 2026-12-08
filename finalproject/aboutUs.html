@@ -18,6 +18,7 @@
     <script src="scripts/date.js" defer></script>
     <script src="scripts/navigation.js" defer></script>
     <script src="scripts/visit.js" defer></script>
+    <script src="scripts/about.js"></script>
 </head>
 <body>
     <header>
@@ -66,11 +67,12 @@
             
             
                 <label for="productType">Product Type</label>
-                <select name="ProductType" id="productType" title="Select a Product Type" required multiple>
+                <select name="ProductType" id="productType" title="Select a Product Type" required >
                     <option value="" disabled selected> Select a Product Type</option>
-                    <option value="sea foods"> Sea Foods </option>
-                    <option value="meat">Meat</option>
-                    <option value="special">Special</option>
+                    <option value="sea foods"> Brut </option>
+                    <option value="meat">Flexible</option>
+                    <option value="special">Limited</option>
+                    
                     
                 </select>
             
@@ -86,6 +88,77 @@
             
             </form>
         </section>
+        <!--  productType Cards-->
+        <section class="membership-card">
+            <h2>Details of Product Type</h2>
+            <div class="level">
+                <h3>Brut</h3>
+                <a href="#modal-np" data-modal="modal-np" class="modal-link">Learn More</a>
+            </div>
+            <div class="level">
+                <h3>Flexible</h3>
+                <a href="#modal-bronze" data-modal="modal-bronze" class="modal-link">Learn More</a>
+            </div>
+        
+            <div class="level">
+                <h3>Limited</h3>
+                <a href="#modal-silver" data-modal="modal-silver" class="modal-link">Learn More</a>
+            </div>
+            <div class="level">
+                <h3>All</h3>
+                <a href="#modal-gold" data-modal="modal-gold" class="modal-link">Learn More</a>
+            </div>
+        
+
+        </section>
+        </div>
+        <!-- dialog elements) -->
+        <dialog id="modal-np">
+            <h3>Brut</h3>
+            <p><strong>Minimum to buy:</strong> 5kg</p>
+            <ul>
+                <li>All the sea fishes</li>
+                <li> Up to 15kg covered by your delivery fees</li>
+                <li> Up to 50% of discount await for you for severals products</li>
+            </ul>
+            <button type="button" class="close-btn">Close</button>
+        </dialog>
+        
+        <dialog id="modal-bronze">
+            <h3>Bronze Membership</h3>
+            <p><strong>Annual Cost:</strong> $250</p>
+            <ul>
+                <li>All NP Membership benefits</li>
+                <li>10% discount on business training workshops</li>
+                <li>Ribbon-cutting ceremony for new businesses</li>
+                <li>Quarterly social media spotlight</li>
+            </ul>
+            <button type="button" class="close-btn">Close</button>
+        </dialog>
+        
+        <dialog id="modal-silver">
+            <h3>Silver Membership</h3>
+            <p><strong>Annual Cost:</strong> $500</p>
+            <ul>
+                <li>All Bronze Membership benefits</li>
+                <li>25% discount on Chamber luncheons and special events</li>
+                <li>Rotating spotlight position on the Chamber home page</li>
+                <li>Complimentary booth at the annual Business Expo</li>
+            </ul>
+            <button type="button" class="close-btn">Close</button>
+        </dialog>
+        
+        <dialog id="modal-gold">
+            <h3>Gold Membership</h3>
+            <p><strong>Annual Cost:</strong> $1,000</p>
+            <ul>
+                <li>All Silver Membership benefits</li>
+                <li>50% discount on all VIP events and executive training</li>
+                <li>Permanent prime banner advertising on the home page</li>
+                <li>VIP seating at the annual Mayor; Leaders Banquet</li>
+            </ul>
+            <button type="button" class="close-btn">Close</button>
+        </dialog>
     </main>
     <footer>
         <div class="address">
