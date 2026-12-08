@@ -454,6 +454,31 @@ figcaption{
 
 
 /* ABOUT US PAGE*/
+.location {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    box-shadow: 0 2px 6px var(--color);
+    border-radius: 5px;
+}
+
+.location p {
+    padding-top: 2rem;
+}
+
+.map {
+    width: 90%;
+
+    padding: 1rem;
+}
+.application-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+   padding: 1rem;
+}
 
 form {
     text-align:left;
@@ -510,9 +535,188 @@ input:required {
 input:required:valid {
     border-bottom: solid 8px green;
 }
+.product-card h2 {
+    padding-bottom: 1rem;
+}
+
+/*Modal*/
+.modal-link {
+    display: block;
+    margin-top: 0.5rem;
+    padding: 1rem 0.9rem;
+    background-color: var(--color);
+    color:var(--color1);
+    border-radius: 100px;
 
 
 
+
+
+}
+
+
+.modal-link:hover {
+    background-color: green;
+    transition: 10ms;
+    font-weight: bold;
+}
+
+dialog {
+    width: 50%;
+    height: 50%;
+    
+
+}
+
+dialog ul {
+    text-align: center;
+
+}
+
+dialog h3 {
+    font-style: italic;
+    font-size: larger;
+
+
+
+}
+
+#modal-bronze {
+    background-color: var(--color1);
+}
+
+#modal-silver {
+    background-color:var(--color1);
+}
+
+#modal-gold {
+    background-color: var(--color1);
+}
+
+button:hover {
+    background-color: green;
+    transition: 10ms;
+    font-weight: bolder;
+    color: var(--color1);
+
+}
+
+/*Animation*/
+
+
+
+
+
+.level h3 {
+    position: relative;
+    border: 5px solid transparent;
+    box-shadow: 0 0 1rem var(--color2);
+    
+}
+
+
+.level h3::after {
+    content: '🦈';
+    position: absolute;
+    top: 50%;
+    left: 80%;
+    transform: translate(-50%, -50%);
+    animation: swim 2.5s ease-in-out infinite;
+    display: inline-block;
+}
+
+/* vary according to levels*/
+
+.level:nth-of-type(1) h3::after {
+    filter: hue-rotate(90deg) saturate(1.2);
+}
+
+/* 2. Bronze: Warm Copper/Brown tint */
+.level:nth-of-type(2) h3::after {
+    filter: hue-rotate(-25deg) saturate(1.4) brightness(0.85);
+}
+
+/* 3. Silver: Metallic Grey */
+.level:nth-of-type(3) h3::after {
+    filter: grayscale(100%) brightness(1.15);
+}
+
+/* 4. Gold: Default gold emoji color */
+.level:nth-of-type(4) h3::after {
+    filter: none;
+}
+
+@keyframes swim {
+    0%,
+        100% {
+            transform: translate(-50%, -50%) translateX(0px) translateY(0px) rotate(0deg);
+        }
+    
+        25% {
+            transform: translate(-50%, -50%) translateX(-8px) translateY(-4px) rotate(-6deg);
+        }
+    
+        50% {
+            transform: translate(-50%, -50%) translateX(-14px) translateY(0px) rotate(4deg);
+        }
+    
+        75% {
+            transform: translate(-50%, -50%) translateX(-6px) translateY(4px) rotate(-4deg);
+        }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .level h3::after {
+        animation: none;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/*THANK YOU PAGE style*/
+
+.thank {
+    background-color: rgb(241, 231, 219);
+
+}
+
+.thank h1 {
+    text-align: center;
+    padding: 2rem;
+}
+
+.thank h1::after {
+    content: "✅";
+    display: inline-block;
+    margin-left: 8px;
+    animation: swim 1.5s ease-in-out infinite;
+
+}
+
+@keyframes swim{
+    0%,
+        100% {
+            transform: translate(-50%, -50%) translateX(0px) translateY(0px) rotate(0deg);
+        }
+    
+        25% {
+            transform: translate(-50%, -50%) translateX(-8px) translateY(-4px) rotate(-6deg);
+        }
+    
+        50% {
+            transform: translate(-50%, -50%) translateX(-14px) translateY(0px) rotate(4deg);
+        }
+    
+        75% {
+            transform: translate(-50%, -50%) translateX(-6px) translateY(4px) rotate(-4deg);
+        }
+}
+
+.submission-details {
+
+    text-align: justify;
+    padding: 1rem;
+    font-style: italic;
+}
 
 
 /*3. Footer design*/

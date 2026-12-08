@@ -105,6 +105,11 @@
      transform: scale(1.05) rotate(1.5deg);
  }
  /* About Us*/
+  .application-container {
+      grid-template-columns: 3fr 2fr;
+      align-items: start;
+
+  }
 
  form {
      text-align: left;
@@ -112,9 +117,9 @@
      
      font-weight: bold;
 
- }
-
+ 
  
        
 }
 
+}

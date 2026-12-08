@@ -18,7 +18,7 @@
     <script src="scripts/date.js" defer></script>
     <script src="scripts/navigation.js" defer></script>
     <script src="scripts/visit.js" defer></script>
-    <script src="scripts/about.js"></script>
+    <script src="scripts/about.js" defer></script>
 </head>
 <body>
     <header>
@@ -43,74 +43,84 @@
     <main>
         <section>
             <h1> WHO WE ARE </h1>
-            <p>🌟🌟🌟🌟🌟🌟🌟FISHY D.R. Congo aims to channeled local fishes and foods distribution around big cities of DRC, from
-            rural producers.
-            Our products varies from sea or rivers, agriculture and diverse other local production.🌟🌟🌟🌟🌟🌟🌟</p>
-        </section> 
-        <section>
-            <h2> Register to receive news of latest products </h2>
-            <form action="thankyou.html" method="get">
-                <label for="firstname">First Name:</label>
-                <input type="text" id="firstname" name="firstName" title="Enter your first name" autocomplete="given-name" required>
-            
-                <label for="lastname">Last Name:</label>
-                <input type="text" id="lastname" name="lastName" title="Enter your last name" autocomplete="family-name" required>
-        
-            
-                <label for="emailaddress">Email Address:</label>
-                <input type="email" id="emailaddress" name="emailAddress" title="Enter your email address" autocomplete="email"
-                    placeholder="juliette@gmail.com" required>
-            
-                <label for="mobilephonenumber">Mobile Phone Number:</label>
-                <input type="tel" id="mobilephonenumber" name="mobilePhoneNumber" title="Enter your mobile phone number"
-                    autocomplete="tel" required>
-            
-            
-                <label for="productType">Product Type</label>
-                <select name="ProductType" id="productType" title="Select a Product Type" required >
-                    <option value="" disabled selected> Select a Product Type</option>
-                    <option value="sea foods"> Brut </option>
-                    <option value="meat">Flexible</option>
-                    <option value="special">Limited</option>
-                    
-                    
-                </select>
-            
-                <label for="suggestion">Suggestion:
-                    <textarea id="suggestion" title="what can we improve?"
-                        name="suggestion" rows="3"></textarea>
-                </label>
-            
-            
-                <input type="hidden" id="timestamp" name="timestamp">
-            
-                <input type="submit" value="Subscribe">
-            
-            </form>
+            <div class="location">
+                <p>🌟🌟🌟🌟🌟🌟🌟FISHY D.R. Congo aims to channeled local fishes and foods distribution around big cities of DRC, from
+                rural producers.Our products varies from sea or rivers, agriculture and diverse other local production.🌟🌟🌟🌟🌟🌟🌟</p>
+                <div class="map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d40293.92548717331!2d12.369423712295553!3d-5.918568642988186!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1a5c15fe7f616a83%3A0xd655e622591a79bb!2sMuanda!5e0!3m2!1sfr!2scd!4v1796692837759!5m2!1sfr!2scd"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+                
         </section>
-        <!--  productType Cards-->
-        <section class="membership-card">
-            <h2>Details of Product Type</h2>
-            <div class="level">
-                <h3>Brut</h3>
-                <a href="#modal-np" data-modal="modal-np" class="modal-link">Learn More</a>
-            </div>
-            <div class="level">
-                <h3>Flexible</h3>
-                <a href="#modal-bronze" data-modal="modal-bronze" class="modal-link">Learn More</a>
-            </div>
-        
-            <div class="level">
-                <h3>Limited</h3>
-                <a href="#modal-silver" data-modal="modal-silver" class="modal-link">Learn More</a>
-            </div>
-            <div class="level">
-                <h3>All</h3>
-                <a href="#modal-gold" data-modal="modal-gold" class="modal-link">Learn More</a>
-            </div>
-        
+        <div class="application-container">
+            <section>
+                <h2> Register to receive news of latest products </h2>
+                <form action="thankyou.html" method="get">
+                    <label for="firstname">First Name:</label>
+                    <input type="text" id="firstname" name="firstName" title="Enter your first name" autocomplete="given-name" required>
+                
+                    <label for="lastname">Last Name:</label>
+                    <input type="text" id="lastname" name="lastName" title="Enter your last name" autocomplete="family-name" required>
+            
+                
+                    <label for="emailaddress">Email Address:</label>
+                    <input type="email" id="emailaddress" name="emailAddress" title="Enter your email address" autocomplete="email"
+                        placeholder="juliette@gmail.com" required>
+                
+                    <label for="mobilephonenumber">Mobile Phone Number:</label>
+                    <input type="tel" id="mobilephonenumber" name="mobilePhoneNumber" title="Enter your mobile phone number"
+                        autocomplete="tel" required>
+                
+                
+                    <label for="productType">Product Type</label>
+                    <select name="ProductType" id="productType" title="Select a Product Type" required >
+                        <option value="" disabled selected> Select a Product Type</option>
+                        <option value="sea foods"> Brut </option>
+                        <option value="meat">Flexible</option>
+                        <option value="special">Limited</option>
+                        <option value="special">All</option>
+                        
+                        
+                    </select>
+                
+                    <label for="suggestion">Suggestion:
+                        <textarea id="suggestion" title="what can we improve?"
+                            name="suggestion" rows="3"></textarea>
+                    </label>
+                
+                
+                    <input type="hidden" id="timestamp" name="timestamp">
+                
+                    <input type="submit" value="Subscribe">
+                
+                </form>
+            </section>
+            <!--  productType Cards-->
+            <section class="product-card">
+                <h2>Details of Product Type</h2>
+                <div class="level">
+                    <h3>Brut</h3>
+                    <a href="#modal-np" data-modal="modal-np" class="modal-link">Learn More</a>
+                </div>
+                <div class="level">
+                    <h3>Flexible</h3>
+                    <a href="#modal-bronze" data-modal="modal-bronze" class="modal-link">Learn More</a>
+                </div>
+            
+                <div class="level">
+                    <h3>Limited</h3>
+                    <a href="#modal-silver" data-modal="modal-silver" class="modal-link">Learn More</a>
+                </div>
+                <div class="level">
+                    <h3>All</h3>
+                    <a href="#modal-gold" data-modal="modal-gold" class="modal-link">Learn More</a>
+                </div>
+            
 
-        </section>
+            </section>
+            </div>
         </div>
         <!-- dialog elements) -->
         <dialog id="modal-np">
@@ -125,37 +135,35 @@
         </dialog>
         
         <dialog id="modal-bronze">
-            <h3>Bronze Membership</h3>
-            <p><strong>Annual Cost:</strong> $250</p>
+            <h3>flexible</h3>
+            <p><strong>Minimum to buy:</strong> 1kg</p>
             <ul>
-                <li>All NP Membership benefits</li>
-                <li>10% discount on business training workshops</li>
-                <li>Ribbon-cutting ceremony for new businesses</li>
-                <li>Quarterly social media spotlight</li>
+                <li>Delivery covers only the intended weight</li>
+                <li>0 discount available</li>
+                <li>You can pick them yourself without delivery fees</li>
+                <li>They are ready to cook</li>
             </ul>
             <button type="button" class="close-btn">Close</button>
         </dialog>
         
         <dialog id="modal-silver">
-            <h3>Silver Membership</h3>
-            <p><strong>Annual Cost:</strong> $500</p>
+            <h3>Limited</h3>
+            <p><strong>Minimum to buy</strong> 1kg or 5kg</p>
             <ul>
-                <li>All Bronze Membership benefits</li>
-                <li>25% discount on Chamber luncheons and special events</li>
-                <li>Rotating spotlight position on the Chamber home page</li>
-                <li>Complimentary booth at the annual Business Expo</li>
+                <li>Stock very limited</li>
+                <li>0 discount</li>
+                <li> They are not regular fishes</li>
+                <li>Meat are included</li>
             </ul>
             <button type="button" class="close-btn">Close</button>
         </dialog>
         
         <dialog id="modal-gold">
-            <h3>Gold Membership</h3>
-            <p><strong>Annual Cost:</strong> $1,000</p>
+            <h3>All</h3>
+            <p><strong>Minimum to buy:</strong> it depends</p>
             <ul>
-                <li>All Silver Membership benefits</li>
-                <li>50% discount on all VIP events and executive training</li>
-                <li>Permanent prime banner advertising on the home page</li>
-                <li>VIP seating at the annual Mayor; Leaders Banquet</li>
+                <li>ALL ABOVE INCLUDED </li>
+                
             </ul>
             <button type="button" class="close-btn">Close</button>
         </dialog>

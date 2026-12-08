@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
 // Open modal when a card link is clicked
 document.querySelectorAll(".modal-link").forEach((link) => {
     link.addEventListener("click", (event) => {
-        event.preventDefault(); // Prevent page jump
+        event.preventDefault(); 
         const modalId = link.getAttribute("data-modal");
         document.getElementById(modalId).showModal();
     });
