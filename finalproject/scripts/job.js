@@ -10,7 +10,7 @@ async function loadOpportunities() {
         }
 
         const data = await response.json();
-        // Matches the exact spelling "opprortunities" in your JSON
+        
         displayJobs(data.opprortunities);
     } catch (error) {
         console.error("Error loading job opportunities:", error);
