@@ -28,15 +28,6 @@ function displayJobs(jobs) {
         const title = document.createElement("h2");
         title.textContent = job.jobName;
 
-        const figure = document.createElement("figure");
-        const img = document.createElement("img");
-        img.src = job.imageUrl;
-        img.alt = job.jobName;
-        img.loading = "lazy";
-        img.width = "5";
-        img.height = "5";
-        figure.appendChild(img);
-
         const salary = document.createElement("p");
         salary.textContent = `Salary: ${job.Salary}`;
         salary.style.fontWeight = "bolder";
@@ -65,7 +56,7 @@ function displayJobs(jobs) {
             window.location.href = job.url;
         });
 
-        jobCard.append(title, figure, salary, jobType, deadline, code, button);
+        jobCard.append(title, salary, jobType, deadline, code, button);
         jobContainer.appendChild(jobCard);
     });
 }
