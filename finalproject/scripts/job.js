@@ -62,3 +62,26 @@ function displayJobs(jobs) {
 }
 
 loadOpportunities();
+
+// Add the recruitment status
+
+function addRecruitmentStatus(jobs) {
+    // Get today's date and reset time to midnight for an accurate day-by-day comparison
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    return jobs.map(job => {
+        const deadlineDate = new Date(job.deadline);
+        deadlineDate.setHours(0, 0, 0, 0);
+
+        // If the deadline is today or in the future, it's Active
+        const isExpired = deadlineDate < today;
+
+        return {
+            ...job,
+            status: isExpired ? "Expired" : "Active"
+        };
+    });
+}
+// Example Usage:
+ addRecruitmentStatus();

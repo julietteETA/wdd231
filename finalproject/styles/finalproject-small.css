@@ -721,6 +721,7 @@ button:hover {
 .job-grid{
     display: block;
     text-align: left;
+    padding: 1rem;
     
 }
 .job-grid h2{
@@ -750,12 +751,14 @@ footer {
 
 footer img {
     margin: 5%;
-    width: 50%;
+    width: 50px;
+    height: 50px;
 
 }
 
 .socialmedia {
     display: flex;
+    
 }
 
 #lastmodified {
