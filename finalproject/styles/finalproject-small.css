@@ -450,14 +450,14 @@ figcaption{
     padding: 0.5rem 1rem;
     background-color: var(--color2);
     border-radius: 4px;
-    cursor:pointer;
+    cursor:grab;
     
 }
 .buy-card button :hover {
     transition: 1s;
     background-color: var(--color);
     color: var(--color1);
-    cursor: grabbing;
+   
 }
 
 
@@ -735,17 +735,23 @@ button:hover {
     padding-top: 1rem;
 }
 .job-grid button{
-    width: 20%;
-    
+    width: 20%;   
 }
 .job-grid button:hover {
-    color: var(--color1);
+   font-weight: bolder;
+   background-color: var(--color);
 
 }
 .filter-controls{
     display: flex;
     gap: 1rem;
     padding: 1rem;
+}
+.filter-controls button:hover{
+    background-color: var(--color);
+    transition: 10ms;
+    cursor: pointer;
+    
 }
 
 /*3. Footer design*/

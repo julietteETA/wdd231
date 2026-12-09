@@ -102,6 +102,7 @@ function displayJobs(jobs) {
         const button = document.createElement("button");
         button.type = "button";
         button.style.fontWeight = "bold";
+        
 
         if (job.isExpired) {
             button.textContent = "Closed";
@@ -115,7 +116,7 @@ function displayJobs(jobs) {
 
             button.addEventListener("click", () => {
                 button.style.backgroundColor = "rgb(0, 88, 77)";
-                button.style.color = "rgb(255, 255, 255)";
+                
                 button.style.fontWeight = "bolder";
                 button.style.transition = "20ms";
                 window.location.href = job.url;
