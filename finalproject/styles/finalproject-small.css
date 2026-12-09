@@ -74,7 +74,7 @@ footer {
 
 header {
 
-    border: 1px solid var(--color-var);
+   
     box-shadow: 0 0 30px var(--color3);
 
 }
@@ -436,7 +436,7 @@ figcaption{
     background-color: var(--color1);
     border: 10px;
     padding: 1rem;
-    box-shadow: 0 2px 6px var(--color-var);
+    
 
 }
 
@@ -448,11 +448,16 @@ figcaption{
 
 .buy-card button {
     padding: 0.5rem 1rem;
-    background-color: var(--color-var);
-    color: var(--color1);
+    background-color: var(--color2);
     border-radius: 4px;
-    cursor: pointer;
-    text-transform: capitalize;
+    cursor:pointer;
+    
+}
+.buy-card button :hover {
+    transition: 1s;
+    background-color: var(--color);
+    color: var(--color1);
+    cursor: grabbing;
 }
 
 
@@ -513,8 +518,8 @@ form textarea {
 
 
 input[type="submit"] {
-    background-color: var(--color);
-    color: var(--color1);
+    background-color: var(--color2);
+    color: var(--color3);
     font-size: large;
     font-weight: bold;
     width: 40%;
@@ -526,7 +531,8 @@ input[type="submit"] {
 }
 
 input[type="submit"]:hover {
-    background-color: green;
+    background-color: var(--color);
+    color: var(--color1);
     transition: 10ms;
 
 }
@@ -548,7 +554,7 @@ input:required:valid {
     margin-bottom: 0.5rem;
     padding: 1rem 0.9rem;
     background-color: var(--color2);
-    color:var(--color1);
+    color:var(--color3);
     border-radius: 100px;
 
 
@@ -560,8 +566,9 @@ input:required:valid {
 
 .modal-link:hover {
     background-color:var(--color);
+    color: var(--color1);
     transition: 10ms;
-    font-weight: bold;
+    font-weight: bolder;
 }
 
 dialog {
@@ -597,7 +604,7 @@ dialog h3 {
 }
 
 button:hover {
-    background-color: green;
+    
     transition: 10ms;
     font-weight: bolder;
     color: var(--color1);
@@ -677,10 +684,7 @@ button:hover {
 
 /*THANK YOU PAGE style*/
 
-.thank {
-    background-color: rgb(241, 231, 219);
 
-}
 
 .thank h1 {
     text-align: center;
