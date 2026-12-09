@@ -6,37 +6,37 @@
             "jobName": "Delivery service",
             "fishCode": "Dd001",
             "type": "Part time",
-            "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/profeile.jpg",
+            "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/profile.jpg",
             "deadline": "End October 2026",
             "Salary":"10$ per day",
             "url":"https://whatsapp.com/channel/0029Vb9iniKAYlUGd4C98P2R"
 
         },
         {
-            "jobName": "Delivery service",
-            "fishCode": "Dd001",
-            "type": "Part time",
+            "jobName": "Customer Service",
+            "fishCode": "Dd004",
+            "type": "Full time",
             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/profeile.jpg",
-            "deadline": "End October 2026",
-            "Salary": "10$ per day",
+            "deadline": "End January 2027",
+            "Salary": "1$ per call",
             "url": "https://whatsapp.com/channel/0029Vb9iniKAYlUGd4C98P2R"
         },
         {
-            "jobName": "Delivery service",
-            "fishCode": "Dd001",
+            "jobName": "Sales Manager",
+            "fishCode": "Dd000",
             "type": "Part time",
             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/profeile.jpg",
             "deadline": "End October 2026",
-            "Salary": "10$ per day",
+            "Salary": "20% per Transaction",
             "url": "https://whatsapp.com/channel/0029Vb9iniKAYlUGd4C98P2R"
         },
         {
-           "jobName": "Delivery service",
-            "fishCode": "Dd001",
-            "type": "Part time",
+           "jobName": "Call Center service",
+            "fishCode": "Dd005",
+            "type": "Full time",
             "imageUrl": "https://julietteETA.github.io/wdd231/finalproject/images/profeile.jpg",
-            "deadline": "End October 2026",
-            "Salary": "10$ per day",
+            "deadline": "End January 2027",
+            "Salary": "3$ per client",
             "url": "https://whatsapp.com/channel/0029Vb9iniKAYlUGd4C98P2R"
         
         },

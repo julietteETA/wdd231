@@ -121,5 +121,20 @@
  
        
 }
+/*JOB Opportunities*/
+.job-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+
+}
+.job-grid h2 {
+    padding-top: 2rem;
+}
+
+.job-grid button {
+    width: 40%;
+
+}
 
 }

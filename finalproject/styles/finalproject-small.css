@@ -717,7 +717,23 @@ button:hover {
     padding: 1rem;
     font-style: italic;
 }
+/*JOB OPPORTUNITIES*/
+.job-grid{
+    display: block;
+    text-align: left;
+    
+}
+.job-grid h2{
+    padding-top: 1rem;
+}
+.job-grid button{
+    width: 20%;
+    
+}
+.job-grid button:hover {
+    color: var(--color1);
 
+}
 
 /*3. Footer design*/
 
