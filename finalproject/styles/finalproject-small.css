@@ -28,6 +28,7 @@ body {
 
 .hero img {
     position: relative;
+    width: 10%;
 }
 .title{
     font-size:xx-large;
