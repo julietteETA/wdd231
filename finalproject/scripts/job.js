@@ -1,14 +1,34 @@
 const jobContainer = document.querySelector("#job-cards");
 const jsonUrl = "https://julietteeta.github.io/wdd231/finalproject/data/opportunity.json";
+const filterButtons = document.querySelectorAll(".filter-btn");
 
-//  function to parse "DD-MM-YYYY" into a valid Date object (end of that day)
+let allJobs = [];
+
+// 1. Helper function to convert "DD-MM-YYYY" string into a JavaScript Date
 function parseDeadline(dateString) {
     const [day, month, year] = dateString.split("-").map(Number);
+    // Sets cutoff to the very end of the deadline day (23:59:59)
     return new Date(year, month - 1, day, 23, 59, 59, 999);
 }
 
+// 2. Connect your HTML filter buttons (All, Active, Expired)
+filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+        filterButtons.forEach(btn => btn.classList.remove("active-filter"));
+        button.classList.add("active-filter");
 
+        const filterValue = button.getAttribute("data-filter");
 
+        if (filterValue === "All") {
+            displayJobs(allJobs);
+        } else {
+            const filteredJobs = allJobs.filter(job => job.calculatedStatus === filterValue);
+            displayJobs(filteredJobs);
+        }
+    });
+});
+
+// 3. Fetch JSON and generate the status in JavaScript
 async function loadOpportunities() {
     try {
         const response = await fetch(jsonUrl);
@@ -18,26 +38,42 @@ async function loadOpportunities() {
         }
 
         const data = await response.json();
-        
-        displayJobs(data.opportunities);
+        const today = new Date();
+
+        // Create the status property directly in JavaScript
+        allJobs = data.opportunities.map(job => {
+            const deadlineDate = parseDeadline(job.deadline);
+            const isExpired = today > deadlineDate;
+
+            return {
+                ...job,
+                isExpired: isExpired,
+                calculatedStatus: isExpired ? "Expired" : "Active"
+            };
+        });
+
+        displayJobs(allJobs);
     } catch (error) {
         console.error("Error loading job opportunities:", error);
         jobContainer.innerHTML = "<p>Unable to load job opportunities at this time.</p>";
     }
 }
 
+// 4. Build the HTML cards including the newly created status line
 function displayJobs(jobs) {
     jobContainer.innerHTML = "";
-    const present = new Date();
+
+    if (jobs.length === 0) {
+        jobContainer.innerHTML = "<p>No job opportunities found for this filter.</p>";
+        return;
+    }
 
     jobs.forEach((job, index) => {
-        //Recruitment status 
-        const deadlineDate = parseDeadline(job.deadline);
-        const isExpired = present > deadlineDate;
-        const statusText = isExpired ? "Expired" : "Active";
-        //Other element in the card
         const jobCard = document.createElement("section");
         jobCard.classList.add("job-card", `job-card-${index + 1}`);
+        if (job.isExpired) {
+            jobCard.classList.add("expired");
+        }
 
         const title = document.createElement("h2");
         title.textContent = job.jobName;
@@ -56,18 +92,18 @@ function displayJobs(jobs) {
         const code = document.createElement("p");
         code.textContent = `Code: ${job.fishCode}`;
 
-        // Create and style the Recruitment Status element
-        const status = document.createElement("p");
-        status.textContent = `Status: ${statusText}`;
-        status.classList.add("recruitment-status", isExpired ? "status-expired" : "status-active");
-        status.style.fontStyle = "italic";
-        status.style.color = isExpired ? "rgb(180, 0, 0)" : "rgb(0, 128, 0)";
-        
+        // Create the Status line in JavaScript
+        const statusLine = document.createElement("p");
+        statusLine.textContent = `Status: ${job.calculatedStatus}`;
+        statusLine.classList.add("recruitment-status");
+        statusLine.style.fontStyle = "italic";
+        statusLine.style.color = job.isExpired ? "rgb(180, 0, 0)" : "rgb(0, 128, 0)";
+
         const button = document.createElement("button");
         button.type = "button";
         button.style.fontWeight = "bold";
-        
-        if (isExpired) {
+
+        if (job.isExpired) {
             button.textContent = "Closed";
             button.disabled = true;
             button.style.backgroundColor = "rgb(200, 200, 200)";
@@ -75,27 +111,23 @@ function displayJobs(jobs) {
             button.style.cursor = "not-allowed";
         } else {
             button.textContent = "Apply Now";
-            button.style.color = "rgb(9, 3, 17)";
+            
 
+            button.addEventListener("click", () => {
+                button.style.backgroundColor = "rgb(0, 88, 77)";
+                button.style.color = "rgb(255, 255, 255)";
+                button.style.fontWeight = "bolder";
+                button.style.transition = "20ms";
+                window.location.href = job.url;
+            });
+        }
 
-
-        button.addEventListener("click", () => {
-            button.style.backgroundColor = "rgb(0, 88, 77)";
-            button.style.color = "rgb(255, 255, 255)";
-            button.style.fontWeight = "bolder";
-            button.style.transition = "20ms";
-            window.location.href = job.url;
-        });
-        
-    }
-
-        jobCard.append(title, salary, jobType, deadline, code, status, button);
+        // Append all elements including statusLine
+        jobCard.append(title, salary, jobType, deadline, code, statusLine, button);
         jobContainer.appendChild(jobCard);
     });
 }
 
 loadOpportunities();
-
-// Add the recruitment status
 
 
