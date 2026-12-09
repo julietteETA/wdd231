@@ -313,7 +313,7 @@ figcaption{
 
 .spotlight{
     width: 20%;
-    background-color: grey;
+    background-color: rgb(128, 128, 128);
     
     font-weight: bold;
     box-shadow: 0 0 1rem var(--color2);
@@ -536,11 +536,11 @@ input[type="submit"]:hover {
 }
 
 input:required {
-    border-left: solid 8px red;
+    border-left: solid 8px rgb(255, 0, 0);
 }
 
 input:required:valid {
-    border-bottom: solid 8px green;
+    border-bottom: solid 8px rgb(0, 128, 0);
 }
 .product-card h2 {
     padding-bottom: 1rem;
