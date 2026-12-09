@@ -45,7 +45,7 @@ function displayItems(productList) {
 
         const button = document.createElement("button");
         button.type = "button";
-        button.textContent = "Learn More";
+        button.textContent = "Buy";
         button.style.color = "rgb(9, 3, 17)";
         button.style.fontWeight = "bold";
 
