@@ -126,6 +126,9 @@
  
        
 }
+.product-card h2 {
+    padding-bottom: 4rem;
+}
 /*JOB Opportunities*/
 .job-grid {
     display: grid;

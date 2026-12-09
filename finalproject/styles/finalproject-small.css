@@ -545,9 +545,9 @@ input:required:valid {
 /*Modal*/
 .modal-link {
     display: block;
-    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
     padding: 1rem 0.9rem;
-    background-color: var(--color);
+    background-color: var(--color2);
     color:var(--color1);
     border-radius: 100px;
 
@@ -559,7 +559,7 @@ input:required:valid {
 
 
 .modal-link:hover {
-    background-color: green;
+    background-color:var(--color);
     transition: 10ms;
     font-weight: bold;
 }
